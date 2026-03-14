@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Suporte do App</title>
+</head>
+
+<body>
+
+<h1>Suporte</h1>
+
+<p>Bem-vindo à página de suporte dos aplicativos do projeto: Trecos Uteis Apps.</p>
+
+<h2>Contato</h2>
+<p>Email: mateusneto1995@gmail.com</p>
+
+<h2>Links úteis</h2>
+<ul>
+<li><a href="faq.html">FAQ</a></li>
+<li><a href="privacy.html">Política de Privacidade</a></li>
+<li><a href="eula.html">Termos de Uso</a></li>
+</ul>
+
+</body>
+</html>
